@@ -6,6 +6,10 @@ Ever wanted to make mind maps, but making them in other systems always seems to 
 
 Or maybe you don't really care about any of that! After all, this is just a hobby project of mine! :D
 
+## AI Disclaimer
+
+AI was not used to write any code, or run any processes for this project, nor to create any assets, but has been used to help unstick my mind when I get stuck on some parts. All code is written by hand as part of my own improvement.
+
 ## Getting Started
 
 First, run the development server:
