@@ -1,26 +1,45 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  @apply p-0 m-0;
+  min-height: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-black text-white;
+}
+
+header {
+  @apply p-3 flex items-center justify-between h-16;
+}
+
+main {
+  @apply h-screen w-full flex flex-col relative;
+  height: calc(100vh - (var(--spacing) * 16));
+}
+
+footer {
+  @apply p-3;
+}
+
+h1 {
+  @apply p-1 text-center text-2xl;
+}
+
+h2 {
+  @apply text-lg;
+}
+
+.scene-container {
+  @apply w-full grow p-8;
+}
+
+.left-menu {
+  @apply absolute right-full border border-gray-800 w-1/5 p-4 rounded-lg;
+  height: calc(100% - (var(--spacing) * 4));
+}
+
+.left-menu-open {
+  right: calc(100% - ((1 / 5) * 100%) - 1%);
 }
