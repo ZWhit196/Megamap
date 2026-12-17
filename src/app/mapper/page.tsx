@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Scene from '@/components/visualisation/Scene';
 import DataMap from '@/components/visualisation/DataMap';
 import * as DATA from '@/components/data/data';
+import { Effects } from '@/components/visualisation/Effects';
 
 export default function Mapper() {
   const [data_map, set_data_map] = useState<DATA.PointMap>(
@@ -22,7 +23,7 @@ export default function Mapper() {
           <DataMap
             map={data_map}
             items={ids}
-            item_click={(id: string | null) => {
+            itemClick={(id: string | null) => {
               if (id !== null) {
                 const item: DATA.Point | null = DATA.get_point(data_map, id);
 
@@ -34,6 +35,7 @@ export default function Mapper() {
               }
             }}
           />
+          <Effects />
         </Scene>
 
         {/* Menus */}

@@ -1,8 +1,8 @@
 type PointStyle = {
   shape?: string;
   colours?: {
-    primary?: number[];
-    secondary?: number[];
+    primary?: string;
+    secondary?: string;
   };
   glow?: boolean;
 };
@@ -60,7 +60,7 @@ export function preset_points(): PointMap {
       submap: ['d', 'e'],
       style: {
         colours: {
-          primary: '#00FF00',
+          primary: '#ff0000',
         },
       },
     },
@@ -72,7 +72,7 @@ export function preset_points(): PointMap {
       submap: ['d', 'e'],
       style: {
         colours: {
-          primary: '#00FF00',
+          primary: '#00ff00',
         },
       },
     },
@@ -84,7 +84,7 @@ export function preset_points(): PointMap {
       submap: ['d', 'e', 'f'],
       style: {
         colours: {
-          primary: '#00FF00',
+          primary: '#0000ff',
         },
       },
     },
@@ -96,7 +96,7 @@ export function preset_points(): PointMap {
       submap: [],
       style: {
         colours: {
-          primary: '#00FF00',
+          primary: '#112233',
         },
       },
     },
@@ -108,7 +108,7 @@ export function preset_points(): PointMap {
       submap: [],
       style: {
         colours: {
-          primary: '#00FF00',
+          primary: '#ffddee',
         },
       },
     },
@@ -120,7 +120,7 @@ export function preset_points(): PointMap {
       submap: ['d', 'e'],
       style: {
         colours: {
-          primary: '#00FF00',
+          primary: '#eeeeee',
         },
       },
     }
